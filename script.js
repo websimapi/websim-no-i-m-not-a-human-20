@@ -228,6 +228,8 @@ document.addEventListener('DOMContentLoaded', () => {
             // fade out the black loading overlay now that user confirmed
             const loadingOverlay = document.getElementById('loading-overlay');
             if (loadingOverlay) loadingOverlay.classList.add('hidden');
+            const figure = document.querySelector('.figure-container');
+            if (figure) figure.classList.add('creep-in');
             title.textContent = '';
             const prefix = document.createElement('span');
             const rest = document.createElement('span');

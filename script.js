@@ -391,9 +391,9 @@ document.addEventListener('DOMContentLoaded', () => {
         // Wait for all sounds to load (do NOT hide loading overlay here)
         await loadAllSounds();
 
-        // remove automatic fade-out on load completion
-        // loadingOverlay.classList.add('hidden');
-        // loadingOverlay.addEventListener('transitionend', () => { initOverlayFlow(); }, { once: true });
+        // hide spinner but keep black overlay until "Yes..." click
+        const spinner = loadingOverlay && loadingOverlay.querySelector('.loader');
+        if (spinner) spinner.style.display = 'none';
     }
 
     main();

@@ -49,6 +49,7 @@
         </defs>
     </svg>
     <div class="background-drip" aria-hidden="true"></div>
+    <canvas id="fog-canvas" aria-hidden="true"></canvas>
     <div class="green-filter"></div>
     <div id="app">
         <div class="side-panel left-panel">
@@ -113,7 +114,6 @@
     <script type="module" src="script.js"></script>
     <button id="audio-unlock" class="audio-unlock" hidden>Enable Audio</button>
     <div class="ui-overlay" id="ui-overlay" aria-modal="true" role="dialog">
-        <canvas id="fog-canvas" aria-hidden="true"></canvas>
         <div class="overlay-inner">
             <p id="overlay-prompt" class="type-line" aria-live="polite"></p>
             <button id="overlay-yes" class="overlay-btn" disabled>Yes...</button>
